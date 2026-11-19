@@ -133,6 +133,18 @@
         ]
     },
     {
+        "firstday": "2026-11-19",
+        "lastday": "2026-12-02",
+        "skip": false,
+        "entries": [
+            {
+                "name": "Coop App -> Wägeli Rush",
+                "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
+                "dueOffsetDays": 0
+            }
+        ]
+    },
+    {
         "firstday": "2026-09-21",
         "lastday": "2026-10-11",
         "skip": false,
