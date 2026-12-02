@@ -16,8 +16,10 @@ The script is designed for scheduled automation through GitHub Actions, but it c
 5. The entries from all matching timespans are merged and posted to Trello.
 
 If an entry contains a `link`, the card is created with that link attached.
+If an entry contains a `desc`, the card is created with that description (supports Markdown).
 If an entry includes labels, they are added to the card after creation.
 If an entry includes a valid due configuration, a Trello due date is added to the card.
+If an entry includes an array of `items`, a Trello checklist named "Tasks" is generated inside the card.
 
 ## Repository structure
 
@@ -64,9 +66,19 @@ Each object contains a date range, a `skip` flag, an optional `cron` field, and 
     "entries": [
       { "name": "Apfelkiste Wettbewerb", "link": "https://www.apfelkiste.ch/kisten-win.html" },
       { "name": "Migrolino App -> Win (Würfelspiel)", "dueOffsetDays": 2, "dueTime": "18:30" },
-      { "name": "Scoop -> Daily Game", "dueOffsetDays": 1 },
+      { "name": "Scoop -> Daily Game", "dueOffsetDays": 1, "desc": "Check the dashboard for instructions." },
       { "name": "Evening reminder", "dueTime": "20:00" },
-      { "name": "Example", "link": "https://www.example.com", "labels": [ { "name": "win", "color": "red" }, { "name": "daily", "color": "blue" } ], "dueOffsetDays": 3, "dueTime": "12:00" }
+      { 
+        "name": "Rätsel aus der Coopzeitung", 
+        "link": "https://coopzeitung.ch",
+        "desc": "Wöchentliche Rätselrunde.\n\n**Wichtig:** Bitte Einsendeschluss beachten!",
+        "labels": [ { "name": "win", "color": "red" } ],
+        "items": [
+          { "name": "Kreuzworträtsel", "link": "https://coopzeitung.ch/kwr" },
+          { "name": "Sudoku" },
+          { "name": "Binoxxo" }
+        ]
+      }
     ]
   }
 ]
@@ -81,9 +93,13 @@ Each object contains a date range, a `skip` flag, an optional `cron` field, and 
 - `entries`: Array of cards to create.
 - `entries[].name`: Required card title.
 - `entries[].link`: Optional link attached to the card.
+- `entries[].desc`: Optional card description (supports standard Markdown language).
 - `entries[].dueOffsetDays`: Optional number of days added to the current run date before the due date is calculated.
 - `entries[].dueTime`: Optional due time in `HH:mm` format.
 - `entries[].labels`: Optional array of labels, each with `name` and `color`.
+- `entries[].items`: Optional array of checklist items to add to the card.
+- `entries[].items[].name`: Required name for the specific checklist item.
+- `entries[].items[].link`: Optional link appended directly to the checklist item name.
 
 ### Behavior notes
 
