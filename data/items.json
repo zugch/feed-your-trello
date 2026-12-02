@@ -1,25 +1,14 @@
 [
     {
-        "firstday": "2026-07-02",
-        "lastday": "2026-08-14",
+        "firstday": "2026-09-27",
+        "lastday": "2026-10-18",
         "skip": false,
         "entries": [
             {
-                "name": "Migros Sommer-Gewinnspiel",
-                "link": "https://www.migros.ch/de/content/sommer-gewinnspiel-migros-online-26",
+                "name": "Apfelkiste Kisten-Win",
+                "desc": "Schüttle die Apfelkiste – bis am 18. Oktober wartet täglich ein neuer Gewinn auf dich. Jede Teilnahme bringt dir zusätzlich ein Los für die Verlosung am Ende der Aktion im Gesamtwert von über CHF 5'000.",
+                "link": "https://www.apfelkiste.ch/kisten-win.html",
                 "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" } ],
-                "dueOffsetDays": 0
-            }
-        ]
-    },
-    {
-        "firstday": "2026-07-01",
-        "lastday": "2026-08-31",
-        "skip": false,
-        "entries": [
-            {
-                "name": "ENGIE Vianeo - Summer Recharge",
-                "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
                 "dueOffsetDays": 0
             }
         ]
@@ -55,7 +44,7 @@
         "skip": false,
         "entries": [
             {
-                "name": "Migrolino App -> Win (Würfelspiel)",
+                "name": "Migrolino App -> Win (Würfelspiel/Glücksrad)",
                 "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
                 "dueOffsetDays": 0
             },
@@ -67,12 +56,65 @@
         ]
     },
     {
-        "firstday": "2026-06-18",
-        "lastday": "2026-07-01",
+        "firstday": "2026-09-28",
+        "lastday": "2026-11-08",
         "skip": false,
         "entries": [
             {
-                "name": "Supercard App -> Baby Moments",
+                "name": "Limited (Kiosk) -> Glücksrad",
+                "desc": "Täglich einen 50.- Gutschein für avec/k-kiosk gewinnen.",
+                "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
+                "dueOffsetDays": 0
+            }
+        ]
+    },
+    {
+        "firstday": "2026-11-09",
+        "lastday": "2026-11-18",
+        "skip": false,
+        "entries": [
+            {
+                "name": "Limited (Kiosk) -> Scratch & Win!",
+                "desc": "Rubbel dein Los frei und sieh, ob du gewonnen hast.",
+                "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
+                "dueOffsetDays": 0
+            }
+        ]
+    },
+    {
+        "firstday": "2026-10-12",
+        "lastday": "2026-12-03",
+        "skip": false,
+        "entries": [
+            {
+                "name": "AVIA -> Gratis Tanken 2026",
+                "desc": "Tägliche Sofortpreise und Tank-Gutschein als Hauptpreis.",
+                "link": "https://win.avia.ch/",
+                "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" } ],
+                "dueOffsetDays": 0
+            }
+        ]
+    },
+    {
+        "firstday": "2026-09-17",
+        "lastday": "2026-09-30",
+        "skip": false,
+        "entries": [
+            {
+                "name": "Supercard App -> Coop Pronto: Spin",
+                "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
+                "dueOffsetDays": 0
+            }
+        ]
+    },
+    {
+        "firstday": "2026-10-29",
+        "lastday": "2026-11-10",
+        "skip": false,
+        "entries": [
+            {
+                "name": "Supercard App -> Supercard Universe",
+                "desc": "13 Games, 13 Gewinne\n\nEntdecken Sie in 13 galaktischen Games das Supercard Universum und tauchen Sie ein in die unterschiedlichsten Welten unserer Partner. Versuchen Sie Ihr Glück und sichern Sie sich Belohnungen wie Rabatte, zusätzliche Superpunkte und Gratisprodukte der Supercard Partner.",
                 "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
                 "dueOffsetDays": 0
             }
@@ -85,6 +127,18 @@
         "entries": [
             {
                 "name": "Coop App -> Play & Win",
+                "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
+                "dueOffsetDays": 0
+            }
+        ]
+    },
+    {
+        "firstday": "2026-11-19",
+        "lastday": "2026-12-02",
+        "skip": false,
+        "entries": [
+            {
+                "name": "Coop App -> Wägeli Rush",
                 "labels": [ { "name": "win", "color": "red" }, { "name": "app", "color": "yellow" } ],
                 "dueOffsetDays": 0
             }
@@ -104,13 +158,13 @@
         ]
     },
     {
-        "firstday": "2026-05-25",
-        "lastday": "2026-07-19",
+        "firstday": "2026-08-17",
+        "lastday": "2026-09-27",
         "skip": false,
         "entries": [
             {
-                "name": "K-Kiosk - Event'n'Rail",
-                "link": "https://eventnrail.okpunktstrich.ch/de/",
+                "name": "K-Kiosk - GA-Night",
+                "link": "https://ganight.okpunktstrich.ch/de/win-a-ga-night",
                 "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" }, { "name": "app", "color": "yellow" } ],
                 "dueOffsetDays": 0
             }
@@ -125,6 +179,20 @@
             {
                 "name": "Migros-Magazin Rätsel",
                 "link": "https://magazine.migros.ch/de.html",
+                "items": [
+                    {
+                      "name": "Kreuzworträtsel"
+                    },
+                    {
+                      "name": "Sudoku"
+                    },
+                    {
+                      "name": "Paroli"
+                    },
+                    {
+                      "name": "Quiz"
+                    }
+                ],
                 "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" } ],
                 "dueOffsetDays": 6
             }
@@ -139,6 +207,24 @@
             {
                 "name": "Coopzeitung Rätsel",
                 "link": "https://www.coopzeitung.ch/de/wettbewerbe.html",
+                "items": [
+                    {
+                      "name": "Kreuzworträtsel",
+                      "link": "https://www.coopzeitung.ch/de/wettbewerbe/kreuzwortraetsel-aus-der-coopzeitung.html"
+                    },
+                    {
+                      "name": "Sudoku",
+                      "link": "https://www.coopzeitung.ch/de/wettbewerbe/sudoku-aus-der-coopzeitung.html"
+                    },
+                    {
+                      "name": "Binoxxo",
+                      "link": "https://www.coopzeitung.ch/de/wettbewerbe/binoxxo-aus-der-coopzeitung.html"
+                    },
+                    {
+                      "name": "Jamadu",
+                      "link": "https://www.coopzeitung.ch/de/wettbewerbe/ihre-loesung-zum-jamadu-raetsel.html"
+                    }
+                ],
                 "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" } ],
                 "dueOffsetDays": 6,
                 "dueTime": "16:00"
@@ -153,6 +239,7 @@
         "entries": [
             {
                 "name": "Wochenblatt Kreuzworträtsel",
+                "link": "https://www.wochenblatt.ch/wob/e-paper",
                 "labels": [ { "name": "win", "color": "red" }, { "name": "offline", "color": "purple" } ],
                 "dueOffsetDays": 4
             }
@@ -162,11 +249,36 @@
         "firstday": "2020-01-01",
         "lastday": "2099-12-31",
         "skip": false,
-        "cron": "* * 10 * *",
+        "cron": "* * 1 * *",
         "entries": [
             {
                 "name": "HEV Kreuzworträtsel",
+                "desc": "* monatlich\n\n* Zusätzliche Gewinnmöglichkeit bei Insta-Post",
+                "link": "https://www.hev-schweiz.ch/wohnen/produkte-neuheiten/kreuzwortraetsel",
+                "items": [
+                    {
+                      "name": "Kreuzworträtsel"
+                    },
+                    {
+                      "name": "Insta-Post"
+                    }
+                ],
                 "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" } ],
+                "dueOffsetDays": 25
+            },
+            {
+                "name": "Volg-Magazin Rätsel",
+                "desc": "Kreuzworträtsel und Wettbewerb.",
+                "link": "https://www.volg.ch/dorfplatz/kundenmagazin-oeise-lade/",
+                "items": [
+                    {
+                      "name": "Kreuzworträtsel"
+                    },
+                    {
+                      "name": "Wettbewerb"
+                    }
+                ],
+                "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" }, { "name": "offline", "color": "purple" } ],
                 "dueOffsetDays": 25
             }
         ]
@@ -178,7 +290,17 @@
         "entries": [
             {
                 "name": "Example",
+                "desc": "# Project Summary\n\nThis is a **bolded** introduction line.\n\n* Task Item 1\n* Task Item 2\n\nReview the [documentation](https://trello.com) for updates.",
                 "link": "https://www.example.com",
+                "items": [
+                    {
+                    "name": "Task with link",
+                    "link": "https://www.trello.com"
+                    },
+                    {
+                    "name": "Task without link"
+                    }
+                ],
                 "labels": [ { "name": "win", "color": "red" }, { "name": "browser", "color": "green" }, { "name": "app", "color": "yellow" }, { "name": "discount", "color": "orange" } ],
                 "dueOffsetDays": 3,
                 "dueTime": "12:00"
