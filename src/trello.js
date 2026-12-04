@@ -1,5 +1,5 @@
 const axios = require('axios');
-const path = require('path');
+const { resolveSources, loadSources } = require('./sources');
 const { parse } = require('@datasert/cronjs-parser');
 const cronjsMatcher = require('@datasert/cronjs-matcher');
 
@@ -8,6 +8,8 @@ const config = {
   token: process.env.TRELLO_TOKEN,
   boardId: process.env.BOARD_ID
 };
+
+const sources = resolveSources(process.argv.slice(2));
 
 function getTodayLunchTime() {
   const today = new Date();
@@ -105,9 +107,8 @@ async function feedTrello() {
       console.log(`✅ Created list "${todayString}": ${listId}`);
     }
 
-    // 5. Read JSON
-    const filePath = path.join(__dirname, '..', 'data', 'items.json');
-    const timespans = require(filePath);
+    // 5. Read JSON sources and merge them
+    const timespans = await loadSources(sources);
 
     // 6. Finde passende Zeitspanne
     const todayProbe = getTodayLunchTime();

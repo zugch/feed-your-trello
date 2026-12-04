@@ -4,14 +4,14 @@ Daily GitHub Actions to feed JSON data into Trello boards.
 
 ## Overview
 
-`feed-your-trello` creates a Trello list for the current day using the format `DD.MM.YYYY`, then fills that list with cards defined in `data/items.json`.
+`feed-your-trello` creates a Trello list for the current day using the format `DD.MM.YYYY`, then fills that list with cards defined in one or more JSON sources (by default `data/items.json`).
 The script is designed for scheduled automation through GitHub Actions, but it can also be run locally for testing.
 
 ## How it works
 
 1. The script checks whether today’s Trello list already exists.
 2. If it does not exist, a new list is created on the configured board.
-3. `data/items.json` is loaded.
+3. All JSON sources are loaded and merged into one array of timespans.
 4. All timespans where `skip` is `false`, today falls between `firstday` and `lastday`, and an optional `cron` expression matches today are collected.
 5. The entries from all matching timespans are merged and posted to Trello.
 
@@ -31,6 +31,7 @@ feed-your-trello/
 ├── data/
 │   └── items.json
 ├── src/
+│   ├── sources.js
 │   └── trello.js
 ├── .env.example
 ├── LICENSE
@@ -50,6 +51,25 @@ For local runs, place them in a `.env` file or export them in your shell.
 For GitHub Actions, store them as repository secrets.
 
 If you use due dates, set `TZ=Europe/Zurich` in the workflow or local environment so times like `23:59` are interpreted in Swiss local time before being converted to ISO 8601 for Trello.
+
+## Sources
+
+The timespans can come from several sources. Pass them as parameters when starting the program:
+
+```bash
+node src/trello.js data/items.json data/weekly.json https://example.com/feed.json
+```
+
+```bash
+npm start -- data/items.json https://gist.github.com/<user>/<id>
+```
+
+- Without parameters, `data/items.json` is used.
+- Local paths are resolved relative to the current working directory.
+- A full `http://` or `https://` URL loads the file from a server. Sources must be publicly reachable; no authorization is sent.
+- GitHub file links (`https://github.com/<owner>/<repo>/blob/<ref>/<path>`) and Gist links (`https://gist.github.com/<user>/<id>`) are converted to their raw content automatically. Other URLs must return the JSON directly.
+- Every source must contain a JSON array of timespans in the format described below. The arrays are concatenated in the given order.
+- If a source cannot be read or is not a valid JSON array, the run fails.
 
 ## data/items.json
 
@@ -148,6 +168,7 @@ npm install && npm start
 ✅ Check Trello board for new date list
 
 If you use due dates locally, run with `TZ=Europe/Zurich npm start`.
+To use other sources locally, pass them after `--`, e.g. `npm start -- data/items.json https://example.com/feed.json`.
 If your setup uses native Node env-file loading, you can also start with `node --env-file-if-exists=.env src/trello.js`.
 
 The script will create or reuse today’s Trello list and populate it with matching cards.
