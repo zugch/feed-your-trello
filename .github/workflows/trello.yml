@@ -30,7 +30,7 @@ jobs:
         TRELLO_KEY: ${{ secrets.TRELLO_KEY }}
         TRELLO_TOKEN: ${{ secrets.TRELLO_TOKEN }}
         BOARD_ID: ${{ secrets.BOARD_ID }}
-      run: node src/trello.js https://gist.github.com/zugch/c54ecd42c522b3ffe7d0bc926f5a36d5
+      run: node src/trello.js
 
     - name: Notify on failure (optional)
       if: failure()
